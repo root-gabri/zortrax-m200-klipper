@@ -1,0 +1,105 @@
+﻿{
+    "deretraction_speed":  [
+                               "30"
+                           ],
+    "enable_filament_ramming":  "0",
+    "from":  "User",
+    "gcode_flavor":  "klipper",
+    "inherits":  "MyKlipper 0.4 nozzle",
+    "machine_end_gcode":  "M104 S0 ; spegni ugello\nM140 S0 ; spegni piatto\nM106 S0 ; spegni ventola\nSET_GCODE_OFFSET Z=0\nG91\nG1 E-2 F1800 ; ritrazione anti-ooze\nG90\nG0 Z175 F600 ; abbassa il piatto\nG28 X Y ; parcheggia testina\nM84 ; spegni motori\nBEEP MS=200",
+    "machine_max_acceleration_e":  [
+                                       "4000",
+                                       "4000"
+                                   ],
+    "machine_max_acceleration_extruding":  [
+                                               "3000",
+                                               "3000"
+                                           ],
+    "machine_max_acceleration_retracting":  [
+                                                "3000",
+                                                "3000"
+                                            ],
+    "machine_max_acceleration_travel":  [
+                                            "3000",
+                                            "3000"
+                                        ],
+    "machine_max_acceleration_x":  [
+                                       "3000",
+                                       "3000"
+                                   ],
+    "machine_max_acceleration_y":  [
+                                       "3000",
+                                       "3000"
+                                   ],
+    "machine_max_acceleration_z":  [
+                                       "50",
+                                       "50"
+                                   ],
+    "machine_max_jerk_e":  [
+                               "2.5",
+                               "2.5"
+                           ],
+    "machine_max_jerk_x":  [
+                               "8",
+                               "8"
+                           ],
+    "machine_max_jerk_y":  [
+                               "8",
+                               "8"
+                           ],
+    "machine_max_jerk_z":  [
+                               "0.4",
+                               "0.4"
+                           ],
+    "machine_max_speed_e":  [
+                                "60",
+                                "60"
+                            ],
+    "machine_max_speed_x":  [
+                                "150",
+                                "150"
+                            ],
+    "machine_max_speed_y":  [
+                                "150",
+                                "150"
+                            ],
+    "machine_max_speed_z":  [
+                                "15",
+                                "15"
+                            ],
+    "machine_start_gcode":  "M140 S[bed_temperature_initial_layer_single]\nM104 S175 ; pre-riscalda ugello per contatto elettrico pulito sulla patch\nM190 S[bed_temperature_initial_layer_single]\nM109 S175\nG28 ; home X Y e Z con rosa rotante sulla patch centrale\nSET_GCODE_OFFSET Z=0.10 ; alza leggermente il 1 layer per evitare perdita passi su piatto microforato\nM109 S[nozzle_temperature_initial_layer]\nG90\nG92 E0\nG1 X15 Y5 Z0.35 F4000 ; posizione linea di spurgo\nG1 X100 E10 F1200 ; linea di spurgo\nG92 E0",
+    "name":  "M200 - N0.4 Klipper",
+    "nozzle_diameter":  [
+                            "0.4"
+                        ],
+    "print_host":  "YOUR_KLIPPER_IP:7125",
+    "printable_area":  [
+                           "0x0",
+                           "200x0",
+                           "200x200",
+                           "0x200"
+                       ],
+    "printable_height":  "179",
+    "printer_extruder_id":  [
+                                "1"
+                            ],
+    "printer_extruder_variant":  [
+                                     "Direct Drive Standard"
+                                 ],
+    "printer_settings_id":  "M200 - N0.4 Klipper",
+    "purge_in_prime_tower":  "0",
+    "retraction_length":  [
+                              "1.2"
+                          ],
+    "retraction_minimum_travel":  [
+                                      "1.5"
+                                  ],
+    "retraction_speed":  [
+                             "35"
+                         ],
+    "thumbnails":  "48x48/PNG, 300x300/PNG",
+    "version":  "2.3.0.3",
+    "z_hop":  [
+                  "0.2"
+              ]
+}
