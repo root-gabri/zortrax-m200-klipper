@@ -1,0 +1,6 @@
+# Ensure shell scripts, Python drivers, and Klipper configs always keep Unix LF line endings
+*.sh text eol=lf
+*.py text eol=lf
+*.cfg text eol=lf
+*.md text eol=lf
+*.json text eol=lf

@@ -105,6 +105,18 @@ This configuration has been verified both with stock components and with an **Al
 
 ---
 
+## ⚠️ Safety & Liability Disclaimer
+
+> [!CAUTION]
+> **USE ENTIRELY AT YOUR OWN RISK.**
+> Modifying 3D printer firmware, flashing microcontrollers, soldering onto live-capable electronics, and operating high-temperature heaters (up to `300–350 °C`) involve serious risks including **fire, electrical shock, short circuits, ground loops, permanent hardware damage ("bricking"), voided warranties, and personal injury**.
+>
+> All documentation, firmware configurations, Python drivers, and slicer profiles in this repository are provided **"AS IS"**, without warranty of any kind, express or implied. **In no event shall the author or contributors be held liable for any direct, indirect, incidental, or consequential damages, property damage, fire, or injury** resulting from the use or misuse of this project.
+>
+> Never leave a modified 3D printer unattended while heating or printing, verify every wiring connection with a multimeter before powering on, and always ensure thermal runaway protection (`[verify_heater]`) remains active.
+
+---
+
 ## License
 
-This project is released under the **GNU General Public License v3.0** — see [LICENSE](LICENSE).
+This project is released under the **GNU General Public License v3.0 (GPL-3.0)** — see the full text in [LICENSE](LICENSE) (including **Sections 15 & 16: Disclaimer of Warranty and Limitation of Liability**). You are free to use, modify, and redistribute it under the terms of GPL-3.0.

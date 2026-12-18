@@ -13,6 +13,11 @@ Questa guida descrive passo-passo tutto il processo per convertire una **Zortrax
 * **Connettore:** 1× pin header maschio da **8 pin (passo 2.54 mm)** da saldare sui fori `DEBUG` + 1× guscio femmina **Dupont 1×8** per un cablaggio definitivo antivibrazione.
 
 > [!CAUTION]
+> **ESCLUSIONE DI RESPONSABILITÀ E SICUREZZA (USA A TUO ESCLUSIVO RISCHIO):**
+> Modificare firmware, sbloccare microcontrollori via SWD, saldare su schede elettroniche e gestire riscaldatori fino a `300–350 °C` comporta rischi reali di **incendio, folgorazione, cortocircuiti, loop di massa, danni permanenti alla scheda madre, decadenza della garanzia e lesioni personali**.
+> Tutto il materiale di questa repository è fornito **"COSÌ COM'È" (AS IS)** senza alcuna garanzia: l'autore **declina ogni responsabilità** per eventuali danni a cose, persone o stampanti derivanti dall'uso o dall'errata applicazione di questa guida. Non lasciare mai una stampante modificata incustodita durante il riscaldamento o la stampa.
+
+> [!CAUTION]
 > **Operazione irreversibile sul bootloader Zortrax:** l'`STM32F103` esce di fabbrica con la protezione di lettura (`RDP`) attiva. Lo sblocco via SWD esegue un **mass erase** hardware che cancella il bootloader proprietario Zortrax (non sarà più possibile caricare firmware `.zcode` ufficiali Z-Suite su quella scheda).
 
 ---
