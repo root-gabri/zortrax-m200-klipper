@@ -12,6 +12,14 @@ Complete, production-tested **Klipper** conversion for the original **Zortrax M2
 
 This repository provides everything needed to bring a classic Zortrax M200 into a modern open-source Klipper workflow while preserving its native hardware features:
 
+## Demo — Native OLED & Menu Running Klipper
+
+> 🎥 **[Watch the SSD1322 OLED & Menu Demo Video](media/oled_menu_demo.mp4)** (`2.67 MB`, 720p MP4 — live printing status & rotary encoder menu on the stock Zortrax M200 screen)
+
+---
+
+## Key Features
+
 - **Stock Mainboard Support (`Rev 5.2`):** Full verified pinout for the onboard `STM32F103VCT6`, `LV8729V` stepper drivers, `AD8495` thermocouple amplifier, `100k` bed NTC (`10 kΩ` pull-up), RGB case LEDs, fans, buzzer, and electrical contact bed probe.
 - **Katapult Bootloader Over UART:** Flash once over SWD (using an ST-Link V2 or a Flipper Zero with `DAP Link`), then perform all future Klipper updates over UART without ever opening the printer again.
 - **Native `SSD1322` 256×64 OLED Driver for Klipper:** Custom Python display driver (`ssd1322.py`) with 48×48 right-side status icons, rotary encoder navigation, buzzer feedback, and a complete Zortrax-inspired menu + live Klipper tuning (Babystepping Z, Speed/Flow %, Material Presets, 5-Patch Leveling, PID Tune).
@@ -61,6 +69,8 @@ flowchart LR
 zortrax-m200-klipper/
 ├── README.md                              # Project overview & quick start (English)
 ├── LICENSE                                # GPL-3.0 license
+├── media/
+│   └── oled_menu_demo.mp4                 # Live OLED & menu demo video (2.67 MB)
 ├── docs/
 │   ├── HARDWARE_PINOUT.md                 # Full Rev 5.2 pinout, LV8729V microstepping, sensors & DEBUG header
 │   ├── FLASHING_GUIDE.md                  # Ground-loop-safe SWD unlock, Katapult + Klipper build & UART flashing
